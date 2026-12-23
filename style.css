@@ -1,0 +1,115 @@
+body {
+    background-color: #222222;
+}
+
+/*for rotating the rect in 3d*/
+.scene {
+    perspective: 800px;
+}
+
+#bg-box {
+    position: absolute;
+    top: 0px;
+    left: 0px;
+
+    background-color: #000000;
+
+    width: 300px;
+    height: 500px;
+
+    border-radius: 20px;
+
+    transition: transform 0.5s ease;
+}
+
+.input {
+    position: absolute;
+    left: 20px;
+
+    background-color: #00ffff;
+    outline-color: transparent;
+    border-color: transparent;
+
+    width: 250px;
+    height: 40px;
+
+    border-radius: 25px;
+
+    transition: transform 0.5s ease;
+
+
+    box-shadow: 0px 0px 20px 5px rgba(0,200,200,1);
+}
+
+input::placeholder{
+color: black;
+}
+
+
+#username {
+    top: 60px;
+}
+
+#password {
+    top: 170px;
+}
+
+#login-button {
+    position: absolute;
+    top: 350px;
+    left: 20px;
+
+    width: 250px;
+    height: 40px;
+
+    background-color: #00ffff;
+    outline-color: transparent;
+    border-color: transparent;
+
+    border-radius: 25px;
+
+    transition: transform 0.5s ease;
+
+    font-weight: 900;
+}
+
+#create-account {
+    position: absolute;
+    top: 430px;
+    left: 40px;
+
+    width: 215px;
+    height: 20px;
+
+    background-color: #000000;
+    outline-color: transparent;
+    border-color: transparent;
+
+    transition: transform 0.5s ease;
+
+    font-weight: 900;
+    color: #0000aa;
+    text-decoration: underline;
+
+    cursor: pointer;
+}
+
+#bg-box.rotated {
+    transform: rotateY(90deg);
+}
+
+#username.rotated {
+    transform: rotateY(90deg);
+}
+
+#password.rotated {
+    transform: rotateY(90deg);
+}
+
+#create-account.rotated {
+    transform: rotateY(90deg);
+}
+
+#login-button.rotated {
+    transform: rotateY(90deg);
+}
